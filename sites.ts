@@ -10,6 +10,13 @@ const SITES: {
     url:"http://zubair.codes",
     email:"sheikhzubairahmed@gmail.com",
   },
+  {
+    name: "The Atari System",
+    slug: "ashley",
+    url: "https://thatgaysystem.au
+      ,
+    email: "us@thatgaysystem.au"
+  },
 //  {
 //    name: "Ingo Wolf",
 //    slug: "ingo",
