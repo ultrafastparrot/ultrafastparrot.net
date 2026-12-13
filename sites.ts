@@ -13,16 +13,15 @@ const SITES: {
   {
     name: "The Atari System",
     slug: "ashley",
-    url: "https://thatgaysystem.au
-      ,
-    email: "us@thatgaysystem.au"
+    url: "https://thatgaysystem.au",
+    email: "us@thatgaysystem.au",
   },
-//  {
-//    name: "Ingo Wolf",
-//    slug: "ingo",
-//    url: "https://ingo.au",
-//    email: "me@ingo.au",
-//  },
+  {
+    name: "Ingo Wolf",
+    slug: "ingo",
+    url: "https://ingo.au",
+    email: "me@ingo.au",
+  },
   {
     name: "Coding Corner",
     slug: "kyle",
