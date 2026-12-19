@@ -57,6 +57,12 @@ const SITES: {
     slug: "h4lo",
     url: "https://h4lo.ca",
     email: "admin@h4lo.ca"
+  },
+  {
+    name: "yux dot one",
+    slug: "yuxdotone",
+    url: "https://yux.one",
+    email: "liam@yux.one"
   }
 ];
 
